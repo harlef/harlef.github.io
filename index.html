@@ -15,15 +15,22 @@ body {
     margin: 0;
 }
 
-.profile-img {
+/* شعار الحرف M النيون */
+.profile-letter {
     width: 110px;
     height: 110px;
+    line-height: 110px; /* لتوسيط الحرف عمودياً */
     border-radius: 50%;
     border: 3px solid #ffcc00;
-    margin-top: 20px;
+    margin: 20px auto;
+    font-size: 60px;
+    font-weight: bold;
+    color: #ffcc00;
+    background: rgba(0, 0, 0, 0.2);
+    text-shadow: 0 0 10px #ffcc00, 0 0 20px #ffcc00; /* تأثير النيون */
+    box-shadow: 0 0 15px rgba(255, 204, 0, 0.4);
 }
 
-/* قسم الصلاة على النبي */
 .dhikr-section {
     background: rgba(255, 255, 255, 0.1);
     backdrop-filter: blur(5px);
@@ -65,7 +72,8 @@ footer { margin-top: 40px; font-size: 14px; opacity: 0.7; }
 </head>
 <body>
 
-<img src="your-photo.jpg" class="profile-img" alt="Mohamed">
+<div class="profile-letter">M</div>
+
 <h1>Mohamed Algzal</h1>
 <p>مبرمج | صانع محتوى | تسويق رقمي</p>
 
