@@ -1,33 +1,46 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Mohamed Algzal | روابط وأخبار برشلونة</title>
+<title>Mohamed Algzal</title>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
 <style>
 body {
     font-family: 'Cairo', sans-serif;
-    background: linear-gradient(135deg, #A50044, #004D98); /* ألوان برشلونة */
+    background: linear-gradient(135deg, #A50044, #004D98);
     text-align: center;
     color: white;
-    padding: 40px 20px;
+    padding: 20px;
+    margin: 0;
 }
 
-/* الصورة الشخصية */
 .profile-img {
-    width: 120px;
-    height: 120px;
+    width: 110px;
+    height: 110px;
     border-radius: 50%;
-    border: 3px solid white;
-    margin-bottom: 15px;
+    border: 3px solid #ffcc00;
+    margin-top: 20px;
 }
 
-/* العنوان والوصف */
-h1 {margin-bottom: 5px;}
-p {opacity: 0.8; margin-bottom: 30px;}
+/* قسم الصلاة على النبي */
+.dhikr-section {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    border-radius: 15px;
+    padding: 20px;
+    margin: 25px auto;
+    max-width: 400px;
+    border: 1px solid rgba(255, 204, 0, 0.3);
+}
 
-/* أزرار التطبيقات */
+.dhikr-text {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffcc00;
+    text-shadow: 0 0 10px rgba(255, 204, 0, 0.5);
+}
+
 .app-button {
     display: flex;
     align-items: center;
@@ -36,118 +49,41 @@ p {opacity: 0.8; margin-bottom: 30px;}
     border: 2px solid #ffcc00;
     color: #ffcc00;
     text-decoration: none;
-    padding: 15px;
+    padding: 12px;
     margin: 10px auto;
     width: 90%;
     max-width: 400px;
     border-radius: 10px;
     font-weight: bold;
-    font-size: 18px;
     transition: 0.3s;
-    box-shadow: 0 0 5px #ffcc00, 0 0 10px #ffcc00;
-}
-.app-button img {
-    width: 25px;
-    height: 25px;
-    margin-right: 10px;
-}
-.app-button:hover {
-    background: #ffcc00;
-    color: #111;
-    transform: scale(1.05);
-    box-shadow: 0 0 15px #ffcc00, 0 0 25px #ffcc00;
 }
 
-/* قسم الأخبار */
-.news-section {
-    margin-top: 40px;
-    text-align: center;
-}
-.news-item {
-    background: rgba(0,0,0,0.3);
-    padding: 15px;
-    margin: 15px auto;
-    border-radius: 10px;
-    max-width: 600px;
-    text-align: right;
-}
-.news-item img {
-    max-width: 100%;
-    border-radius: 10px;
-    margin-bottom: 10px;
-}
+.app-button img { width: 20px; height: 20px; margin-left: 10px; }
 
-/* العداد */
-.visitor-counter {
-    margin-top: 30px;
-    font-size: 20px;
-    font-weight: bold;
-    color: #ffcc00;
-}
-
-/* التذييل */
-footer {
-    margin-top: 40px;
-    font-size: 14px;
-    opacity: 0.6;
-}
+footer { margin-top: 40px; font-size: 14px; opacity: 0.7; }
 </style>
 </head>
 <body>
 
-<img src="yourphoto.jpg" class="profile-img" alt="Profile">
+<img src="your-photo.jpg" class="profile-img" alt="Mohamed">
 <h1>Mohamed Algzal</h1>
 <p>مبرمج | صانع محتوى | تسويق رقمي</p>
 
-<!-- أزرار الروابط -->
-<a href="https://www.facebook.com/x7lag?mibextid=wwXIfr&mibextid=wwXIfr" target="_blank" class="app-button">
-    <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"> فيسبوك
+<div class="dhikr-section">
+    <div class="dhikr-text">اللهم صلِّ على سيدنا محمد</div>
+</div>
+
+<a href="https://www.facebook.com/x7lag" target="_blank" class="app-button">
+    فيسبوك <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png">
 </a>
 
-<a href="https://www.instagram.com/x7msi_?igsh=MW91c2Z2djAwMHRiOA%3D%3D&utm_source=qr" target="_blank" class="app-button">
-    <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png" alt="Instagram"> إنستغرام
+<a href="https://www.instagram.com/x7msi_" target="_blank" class="app-button">
+    إنستغرام <img src="https://cdn-icons-png.flaticon.com/512/174/174855.png">
 </a>
 
 <a href="https://snapchat.com/t/0d9sl7nE" target="_blank" class="app-button">
-    <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png" alt="Snapchat"> سناب شات
+    سناب شات <img src="https://cdn-icons-png.flaticon.com/512/733/733585.png">
 </a>
-
-<a href="https://www.threads.com/@x7msi_" target="_blank" class="app-button">
-    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968885.png" alt="Threads"> ثريدز
-</a>
-
-<!-- قسم الأخبار -->
-<div class="news-section">
-    <h2>أخبار برشلونة</h2>
-
-    <!-- مثال على خبر -->
-    <div class="news-item">
-        <img src="https://upload.wikimedia.org/wikipedia/en/4/47/FC_Barcelona_%28crest%29.svg" alt="خبر برشلونة">
-        <p>برشلونة يفوز على ريال مدريد 3-1 في الدوري الإسباني.</p>
-    </div>
-
-    <!-- أضف أخبار جديدة بنفس الشكل يوميًا -->
-    <!-- 
-    <div class="news-item">
-        <img src="رابط الصورة" alt="وصف الصورة">
-        <p>نص الخبر هنا</p>
-    </div>
-    -->
-</div>
-
-<!-- عداد الزوار -->
-<div class="visitor-counter">
-    عدد الزوار: <span id="count">0</span>
-</div>
-
-<script>
-// عداد الزوار باستخدام CountAPI
-fetch('https://api.countapi.xyz/hit/harlef/github-pages/')
-  .then(res => res.json())
-  .then(res => {
-    document.getElementById('count').innerText = res.value;
-  });
-</script>
 
 <footer>
 © 2026 Mohamed Algzal
